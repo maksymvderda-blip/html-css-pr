@@ -3,42 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Огляд гри Відьмак 3: Дикий Гін</title>
+    
+    <title>Відьмак 3: Дикий Гін — Огляд культової RPG гри</title>
+    <meta name="description" content="Детальний огляд гри Відьмак 3: Дикий Гін. Дізнайтеся про відкритий світ Велену та Скелліґе, відьмацькі школи, магічні знаки та атмосферу фентезі.">
+    <meta name="keywords" content="Відьмак 3, Дикий Гін, Ґеральт з Рівії, CD Projekt Red, RPG гра, відьмацькі знаки, Ґвінт">
+    <meta name="author" content="Прізвище Ім'я">
+
+    <meta property="og:title" content="Відьмак 3: Дикий Гін — Огляд культової RPG гри">
+    <meta property="og:description" content="Огляд ігрового світу, бойової системи, відьмацьких шкіл та знаків у легендарній RPG від CD Projekt Red.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:image" content="https://i.ytimg.com/vi/-mMKnU7di78/maxresdefault.jpg">
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
 
-    <!-- Фіксована шапка -->
     <header class="header">
         <div class="header-container">
-            <div class="logo">Witcher 3 Portal</div>
-            <nav class="nav">
+            <a href="#top" class="logo">Witcher 3 Portal</a>
+            <nav class="nav" aria-label="Головне меню сайту">
                 <a href="#intro">Про гру</a>
                 <a href="#world">Світ</a>
                 <a href="#signs">Знаки</a>
                 <a href="#gallery">Галерея</a>
+                <a href="#feedback">Відгук</a>
             </nav>
         </div>
     </header>
 
-    <div class="container">
+    <main id="main-content" class="container">
         
-        <header class="card">
+        <section class="card hero-section" id="intro">
             <h1 id="page-title">Відьмак 3: Дикий Гін — Огляд культової RPG</h1>
+            <h2 class="visually-hidden">Загальний опис гри та головний герой</h2>
 
-            <!-- Картка героя з відносним та абсолютним позиціонуванням -->
-            <div class="hero-card" id="intro">
-                <span class="badge">ТОП RPG</span>
+            <article class="hero-card">
+                <span class="badge" aria-label="Рейтинг гри: ТОП RPG">ТОП RPG</span>
                 <img src="https://i.ytimg.com/vi/-mMKnU7di78/maxresdefault.jpg" 
-                     alt="Ґеральт з Рівії — головний герой гри Відьмак 3" 
+                     alt="Відьмак Ґеральт з Рівії у бойовому спорядженні на тлі похмурого пейзажу" 
                      class="main-img">
-            </div>
+            </article>
 
             <p class="intro">
                 <strong>«Відьмак 3: Дикий Гін»</strong> — це культова гра, розроблена польською студією CD Projekt Red. 
                 Гравці беруть на себе роль Ґеральта з Рівії, професійного мисливця на монстрів, який шукає свою прийомну дочку Цірі.
             </p>
-        </header>
+        </section>
 
         <section class="card" id="world">
             <h2 class="section-title">Ігровий світ та сюжет</h2>
@@ -47,9 +59,15 @@
                 У цій грі важливу роль відіграє моральний вибір, де рішення рідко бувають чорно-білими, а наслідки можуть виявитися <em class="highlight">вкрай несподіваними</em>.
             </p>
 
+            <aside class="info-note" aria-label="Цікавий факт про гру">
+                <p>
+                    <strong>Цікавий факт за темою:</strong> Загальний обсяг сценарію «Відьмак 3: Дикий Гін» налічує понад 450 000 слів, що еквівалентно чотирьом об'ємним романам, а для озвучення всіх персонажів знадобилося понад 950 акторів у всьому світі.
+                </p>
+            </aside>
+
             <h3 class="section-title">Головні переваги гри:</h3>
             <ul>
-                <li>Г глубокий сюжет та незабутні другорядні квести.</li>
+                <li>Глибокий сюжет та незабутні другорядні квести.</li>
                 <li>Деталізований відкритий світ з унікальними локаціями.</li>
                 <li>Бойова система з використанням мечів, зілля та відьмацьких знаків.</li>
                 <li>Вбудована карткова гра «Ґвінт».</li>
@@ -59,62 +77,159 @@
             <ol>
                 <li>Школа Ведмедя (важка броня та потужний захист).</li>
                 <li>Школа Кота (швидкість та висока шкода від критичних ударів).</li>
-                <li>Школа Грифона (акцент на використанні відьмацьких знаків).</li>
+                <li>Школа Грифона (посилення магічних знаків та швидке відновлення енергії).</li>
             </ol>
         </section>
 
         <section class="card" id="signs">
-            <h2 class="section-title">Корисні посилання та знаки</h2>
-            <p>
-                Щоб дізнатися більше про всесвіт гри, відвідайте 
-                <a href="https://thewitcher.com/" target="_blank">офіційний сайт серії The Witcher</a> або читайте деталі на Вікіпедії.
-            </p>
-
-            <h3 class="section-title">Характеристики відьмацьких знаків</h3>
+            <h2 class="section-title">Відьмацькі знаки</h2>
             <table>
                 <thead>
                     <tr>
-                        <th>Назва знака</th>
-                        <th>Тип магії</th>
-                        <th>Основна дія</th>
+                        <th>Назва знаку</th>
+                        <th>Ефект</th>
+                        <th>Застосування</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td>Аард</td>
-                        <td>Телекінез</td>
-                        <td>Збиває ворогів з ніг або відштовхує їх</td>
+                        <td><strong>Іґні</strong></td>
+                        <td>Пірокінетичний спалах вогню</td>
+                        <td>Підпалювання ворогів та знищення броні</td>
                     </tr>
                     <tr>
-                        <td>Ігні</td>
-                        <td>Вогонь</td>
-                        <td>Підпалює супротивників та наносить періодичну шкоду</td>
+                        <td><strong>Квен</strong></td>
+                        <td>Захисне силове поле</td>
+                        <td>Поглинання вхідної шкоди</td>
                     </tr>
                     <tr>
-                        <td>Квен</td>
-                        <td>Захисне поле</td>
-                        <td>Створює щит, який поглинає фізичну шкоду</td>
+                        <td><strong>Аард</strong></td>
+                        <td>Телекінетичний поштовх</td>
+                        <td>Збивання супротивників з ніг та руйнування перешкод</td>
                     </tr>
                     <tr>
-                        <td>Аксій</td>
-                        <td>Контроль розуму</td>
-                        <td>Оглушує ворога або змушує його битися на вашому боці</td>
+                        <td><strong>Ірден</strong></td>
+                        <td>Магічна пастка на землі</td>
+                        <td>Уповільнення ворогів та матеріалізація привидів</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Аксій</strong></td>
+                        <td>Ментальний вплив</td>
+                        <td>Приголомшення в бою та переконання у діалогах</td>
                     </tr>
                 </tbody>
             </table>
         </section>
 
         <section class="card" id="gallery">
-            <h2 class="section-title">Галерея атмосфери гри</h2>
-            <!-- CSS Grid Галерея -->
+            <h2 class="section-title">Галерея світу</h2>
             <div class="gallery">
-                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=300&auto=format&fit=crop" alt="Густий темний ліс у світі Відьмака">
-                <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=300&auto=format&fit=crop" alt="Старовинний меч мисливця на монстрів">
-                <img src="https://images.unsplash.com/photo-1514539079130-25950c84af65?q=80&w=300&auto=format&fit=crop" alt="Середньовічна фортеця у горах">
+                <div class="gallery-card gallery-item">
+                    <img src="https://i.ytimg.com/vi/-mMKnU7di78/maxresdefault.jpg" alt="Ґеральт у бою">
+                </div>
+                <div class="gallery-card gallery-item">
+                    <img src="https://i.ytimg.com/vi/-mMKnU7di78/maxresdefault.jpg" alt="Пейзажі Велену">
+                </div>
+                <div class="gallery-card gallery-item">
+                    <img src="https://i.ytimg.com/vi/-mMKnU7di78/maxresdefault.jpg" alt="Острови Скелліґе">
+                </div>
             </div>
         </section>
 
-    </div>
+        <section class="card" id="feedback">
+            <h2 class="section-title">Залишити відгук про гру</h2>
+
+            <form action="#" method="POST" class="feedback-form">
+                <div class="form-group">
+                    <label for="user-name">Ваше ім'я *</label>
+                    <input 
+                        type="text" 
+                        id="user-name" 
+                        name="user_name" 
+                        placeholder="Наприклад: Ґеральт із Рівії" 
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="user-email">Електронна пошта *</label>
+                    <input 
+                        type="email" 
+                        id="user-email" 
+                        name="user_email" 
+                        placeholder="witcher@kaermorhen.com" 
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="favorite-school">Ваша улюблена відьмацька школа</label>
+                    <select id="favorite-school" name="favorite_school">
+                        <option value="" disabled selected>--- Оберіть варіант ---</option>
+                        <option value="wolf">Школа Вовка</option>
+                        <option value="bear">Школа Ведмедя</option>
+                        <option value="cat">Школа Кота</option>
+                        <option value="griffin">Школа Грифона</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="user-message">Ваші враження від гри або побажання</label>
+                    <textarea 
+                        id="user-message" 
+                        name="user_message" 
+                        rows="4" 
+                        placeholder="Поділіться улюбленим квестом чи босом..."
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <p class="group-title">Яке доповнення сподобалося найбільше?</p>
+                    <div class="option-item">
+                        <input 
+                            type="radio" 
+                            id="dlc-hearts" 
+                            name="favorite_dlc" 
+                            value="hearts_of_stone" 
+                            checked
+                        >
+                        <label for="dlc-hearts">Кам'яні серця (Hearts of Stone)</label>
+                    </div>
+                    <div class="option-item">
+                        <input 
+                            type="radio" 
+                            id="dlc-blood" 
+                            name="favorite_dlc" 
+                            value="blood_and_wine"
+                        >
+                        <label for="dlc-blood">Кров і вино (Blood and Wine)</label>
+                    </div>
+                </div>
+
+                <div class="form-group option-item">
+                    <input 
+                        type="checkbox" 
+                        id="terms" 
+                        name="terms" 
+                        required
+                    >
+                    <label for="terms">Я погоджуюсь на обробку персональних даних *</label>
+                </div>
+
+                <button type="submit" class="submit-btn">Надіслати відгук</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <p><strong>Witcher 3 Portal</strong> — Фан-сайт культової RPG гри.</p>
+            <p><a href="#top">Повернутися на початок сторінки</a></p>
+        </div>
+    </footer>
+
+    <a href="#top" class="scroll-top btn-top" aria-label="Вгору">↑</a>
 
 </body>
 </html>
